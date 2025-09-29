@@ -1,0 +1,194 @@
+Perfect! Here's the **fully ready-to-use `index.html`** with **all 12 service cards included** under the Services section. You can copy-paste this directly into your project:
+
+```html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Zetus Research & Consulting</title>
+  <meta name="description" content="Zetus Research & Consulting — Research · Data · Strategy" />
+
+  <!-- Basic styling -->
+  <style>
+    :root{
+      --bg:#f7f8fb; --card:#ffffff; --muted:#6b7280; --accent:#4f46e5;
+      --maxw:1100px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;color:#111;}
+    header{background:linear-gradient(90deg,rgba(79,70,229,0.05),transparent);backdrop-filter: blur(2px);position:sticky;top:0;z-index:30;border-bottom:1px solid rgba(0,0,0,0.04)}
+    .container{max-width:var(--maxw);margin:0 auto;padding:20px;}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:44px;height:44px;border-radius:8px;background:var(--accent);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav.desktop{display:flex;gap:10px;align-items:center}
+    a.navlink{padding:8px 12px;border-radius:8px;text-decoration:none;color:inherit;font-weight:600}
+    a.navlink:hover{background:rgba(0,0,0,0.04)}
+    .mobile-toggle{display:none}
+    @media (max-width:880px){
+      nav.desktop{display:none}
+      .mobile-toggle{display:block}
+      .mobile-menu{display:none;padding:12px;background:var(--card);border-top:1px solid rgba(0,0,0,0.04)}
+      .mobile-menu.show{display:block}
+    }
+
+    main{padding:36px 0}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center}
+    @media (max-width:880px){ .hero{grid-template-columns:1fr} }
+
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.04)}
+    .kpi-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px}
+    .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+    @media (max-width:880px){ .services-grid{grid-template-columns:1fr} .kpi-grid{grid-template-columns:repeat(2,1fr)} }
+
+    h1{margin:0;font-size:28px}
+    h2{margin:0 0 10px 0;font-size:22px}
+    p.lead{color:var(--muted);margin-top:12px}
+
+    .clients-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+    @media (max-width:880px){ .clients-grid{grid-template-columns:repeat(2,1fr)} }
+
+    .social-grid{display:flex;gap:10px;flex-wrap:wrap}
+
+    footer{border-top:1px solid rgba(0,0,0,0.04);margin-top:40px;padding:18px 0;color:var(--muted)}
+    .btn{background:var(--accent);color:white;padding:10px 14px;border-radius:8px;text-decoration:none;display:inline-block}
+    small{text-transform:none;color:var(--muted)}
+    .tenders-list{display:flex;flex-direction:column;gap:12px;margin-top:12px}
+    .tender-item{display:flex;justify-content:space-between;align-items:center;padding:12px;border-radius:10px;background:linear-gradient(180deg,#fff,#fbfbff);border:1px solid rgba(79,70,229,0.06)}
+    .muted{color:var(--muted)}
+    .chip{padding:6px 10px;border-radius:999px;background:rgba(79,70,229,0.09);color:var(--accent);font-weight:600}
+    ul.muted{margin:6px 0 0 16px}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container" style="display:flex;align-items:center;justify-content:space-between">
+    <div class="brand">
+      <div class="logo">ZR</div>
+      <div>
+        <div style="font-weight:700">Zetus Research & Consulting</div>
+        <div style="font-size:12px;color:var(--muted)">Research · Data · Strategy</div>
+      </div>
+    </div>
+
+    <nav class="desktop" aria-label="Main navigation">
+      <a class="navlink" href="#home">Home</a>
+      <a class="navlink" href="#about">About</a>
+      <a class="navlink" href="#services">Services</a>
+      <a class="navlink" href="#clients">Clients</a>
+      <a class="navlink" href="#social">Social Media</a>
+      <a class="navlink" href="#tenders">Tenders</a>
+    </nav>
+
+    <div class="mobile-toggle">
+      <button onclick="toggleMobile()" aria-expanded="false" style="border:0;padding:8px 10px;background:transparent;border-radius:8px">☰</button>
+    </div>
+  </div>
+
+  <div id="mobileMenu" class="mobile-menu container" role="menu">
+    <a class="navlink" href="#home" onclick="toggleMobile()">Home</a>
+    <a class="navlink" href="#about" onclick="toggleMobile()">About</a>
+    <a class="navlink" href="#services" onclick="toggleMobile()">Services</a>
+    <a class="navlink" href="#clients" onclick="toggleMobile()">Clients</a>
+    <a class="navlink" href="#social" onclick="toggleMobile()">Social Media</a>
+    <a class="navlink" href="#tenders" onclick="toggleMobile()">Tenders</a>
+  </div>
+</header>
+
+<main class="container">
+  <!-- HOME -->
+  <section id="home" class="hero" aria-labelledby="homeHeading">
+    <div>
+      <h1 id="homeHeading">Hybrid research and strategic consulting for modern organisations</h1>
+      <p class="lead">Zetus Research & Consulting partners with governments, multilateral organisations and firms to deliver rigorous research, pragmatic strategy and data-enabled solutions that drive measurable impact.</p>
+      <div style="margin-top:16px;display:flex;gap:12px;flex-wrap:wrap">
+        <a class="btn" href="#services">Our Services</a>
+        <a class="navlink" href="#tenders">Open Tenders</a>
+      </div>
+      <div class="kpi-grid">
+        <div class="card"><small class="muted">Founded</small><div style="font-weight:700;margin-top:6px">2017</div></div>
+        <div class="card"><small class="muted">Countries</small><div style="font-weight:700;margin-top:6px">8+</div></div>
+      </div>
+    </div>
+    <div class="card">
+      <div style="height:220px;display:flex;align-items:center;justify-content:center;border-radius:8px;border:2px dashed #eee;color:#999">
+        Visual / hero placeholder
+      </div>
+      <div style="display:flex;gap:10px;margin-top:14px">
+        <div style="flex:1" class="card"><small class="muted">Latest report</small><div style="font-weight:700;margin-top:6px">Market Pulse Q3</div></div>
+        <div style="flex:1" class="card"><small class="muted">Open tenders</small><div style="font-weight:700;margin-top:6px">2 active</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" style="margin-top:40px" aria-labelledby="aboutHeading">
+    <h2 id="aboutHeading">About Zetus Research & Consulting</h2>
+    <p class="lead">We are a multidisciplinary team of researchers, data scientists and strategists delivering evidence-based insights, program design, and evaluation support.</p>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px">
+      <div class="card"><div style="font-weight:700">Mission</div><div style="color:var(--muted);margin-top:6px">To power decisions with unbiased and timely evidence.</div></div>
+      <div class="card"><div style="font-weight:700">Vision</div><div style="color:var(--muted);margin-top:6px">A world where policy and business choices are guided by rigorous insights.</div></div>
+      <div class="card"><div style="font-weight:700">Values</div><div style="color:var(--muted);margin-top:6px">Integrity · Rigor · Impact · Collaboration</div></div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" style="margin-top:40px" aria-labelledby="servicesHeading">
+    <h2 id="servicesHeading">Services</h2>
+    <p class="lead">We provide comprehensive research, consulting, and advisory services across multiple domains.</p>
+
+    <div class="services-grid">
+      <!-- 12 Service Cards -->
+      <div class="card">
+        <div style="font-weight:700">Research & Analysis</div>
+        <ul class="muted" style="margin-top:6px;padding-left:18px">
+          <li>Data collection and analytics services</li>
+          <li>Research frameworks for all modules</li>
+          <li>Research report presentation for all modules</li>
+          <li>Other research-related services</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div style="font-weight:700">Strategic Management</div>
+        <ul class="muted" style="margin-top:6px;padding-left:18px">
+          <li>Corporate & Business Strategy</li>
+          <li>Strategic Business Innovation</li>
+          <li>Strategic Marketing Research</li>
+          <li>Business growth advisory (M&A, Alliances, Joint Ventures)</li>
+          <li>Other Strategic Management services</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div style="font-weight:700">International Entrepreneurship</div>
+        <ul class="muted" style="margin-top:6px;padding-left:18px">
+          <li>Cross-border networking & growth of incubators and accelerators</li>
+          <li>Cross-border networking & growth of business & Start-Ups</li>
+          <li>Other International Entrepreneurship services</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div style="font-weight:700">Public Sector Advisory</div>
+        <ul class="muted" style="margin-top:6px;padding-left:18px">
+          <li>Defence and Security</li>
+          <li>Digital Governance, Smart Cities & Smart Villages</li>
+          <li>Climate Change and Environment</li>
+          <li>Government Liaising & lobbying</li>
+          <li>Public Policy Advisory</li>
+          <li>Other Public Sector Advisory services</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div style="font-weight:700">Finance</div>
+        <ul class="muted" style="margin-top:6px;padding-left:18px">
+          <li>Fundraising & Investments Research</li>
+          <li>Valuations (Companies, Projects, IP, Real Estate)</li>
+          <li>Risk Management Advisory</li>
+          <li>Auditing & Cost Accounting</li>
+          <li>International Taxation</li>
+          <li>Forensic Accounting & Due Diligence</li
+```
